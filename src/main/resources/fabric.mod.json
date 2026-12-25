@@ -1,0 +1,10 @@
+{
+  "schemaVersion": 1,
+  "id": "fullerfx",
+  "version": "1.4.0",
+  "name": "FullerFx",
+  "description": "Лёгкие киллэффекты с меню (Right Shift)",
+  "environment": "client",
+  "entrypoints": { "client": ["ua.killfx.KillFx"] },
+  "depends": { "fabricloader": ">=0.18.0", "minecraft": "1.21.11", "java": ">=21", "fabric-api": "*" }
+}
